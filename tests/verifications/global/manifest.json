@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-17T02:17:16.493828Z",
+  "project": "Saltline Surfboards",
+  "packages": [
+    {
+      "id": "task-002-saltline-surf",
+      "path": "tasks/task-002-saltline-surf",
+      "revision": 1,
+      "score": 100,
+      "evidence": "17/17",
+      "seal": "3187d5478f1582353a88f04f60a2c47585fb017767b04c82c3bfc8ab7440aa75"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 17,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "accessibility_violations": 0
+  },
+  "seal": "3ec0fe85e41f373fa966cde55740a96f4fde1be2d1a8d001203686a381da09cd"
+}
