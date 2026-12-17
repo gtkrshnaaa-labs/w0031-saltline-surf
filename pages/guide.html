@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Board Guide | Saltline</title>
+    <meta name="description" content="Design stock surfboard shaping studio site with board catalogue, board guide, shaping bay visit, journal, and a quiver tray." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@400;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="guide" data-nav="guide">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">Choosing a board</p>
+        <h1>Length, foam, and the wave in front of you.</h1>
+        <p class="lede">A plain guide to the main board families and how to pick one for the days you really surf.</p>
+      </section>
+      <section class="section info-section" aria-label="Board Guide">
+        <div class="info-block">
+          <h2>Three families</h2>
+          <p>Most boards on the rack fall into one of three families. The right one depends on the wave, not the label.</p>
+          <div class="info-cards"><article class="info-card"><h3>Longboard</h3><p>Glide, early paddling, and nose riding on small clean days.</p></article><article class="info-card"><h3>Midlength</h3><p>The easy middle: paddles well, turns smoothly, works in most surf.</p></article><article class="info-card"><h3>Shortboard</h3><p>Built for steeper, faster waves and a more active ride.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Volume and foam</h2>
+          <p>More foam floats more and paddles earlier; less foam turns more easily. Match the volume to your weight and experience.</p>
+          <ul class="info-list"><li>More volume for small waves and less frequent surfers</li><li>Less volume for steep waves and experienced riders</li><li>Ask us to compare two boards side by side</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Try before you order</h2>
+          <p>We keep demo boards in the main lengths. Borrow one for a morning at the harbour break and tell us how it felt.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
