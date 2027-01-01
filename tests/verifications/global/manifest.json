@@ -1,26 +1,64 @@
 {
-  "schema": "verification-global-manifest/v2",
-  "status": "verified",
-  "score": 100,
-  "updated_at": "2026-12-17T02:17:16.493828Z",
-  "project": "Saltline Surfboards",
-  "packages": [
+  "project": "w0031-saltline-surf",
+  "designSystem": "default-monochrome-light",
+  "generatedAt": "2027-01-01T09:23:34.800Z",
+  "screenshots": [
     {
-      "id": "task-002-saltline-surf",
-      "path": "tasks/task-002-saltline-surf",
-      "revision": 1,
-      "score": 100,
-      "evidence": "17/17",
-      "seal": "3187d5478f1582353a88f04f60a2c47585fb017767b04c82c3bfc8ab7440aa75"
+      "id": "01",
+      "file": "screenshots/w0031-saltline-surf/01-home-hero-desktop.jpg",
+      "label": "Home Hero (Desktop 1440x900)",
+      "bytes": 127913,
+      "sha256": "692470265f320ce79bac7759740a0008a2af2e284aa82d2607da59fc8adfa907"
+    },
+    {
+      "id": "02",
+      "file": "screenshots/w0031-saltline-surf/02-home-full-desktop.jpg",
+      "label": "Home Full Page (Desktop)",
+      "bytes": 488169,
+      "sha256": "4ec0980ae0849e08b675e885221c090af4a96c9c095c4ae63d314f2b9786411b"
+    },
+    {
+      "id": "03",
+      "file": "screenshots/w0031-saltline-surf/03-catalog-desktop.jpg",
+      "label": "Catalog (pages/boards.html)",
+      "bytes": 501353,
+      "sha256": "ce9bbdaedb59d800c1fc949206bfbf8f5c7ab1569d48c0485a36cea8ab43bb10"
+    },
+    {
+      "id": "04",
+      "file": "screenshots/w0031-saltline-surf/05-detail-desktop.jpg",
+      "label": "Item Detail (Harbour Log 9'2\")",
+      "bytes": 285405,
+      "sha256": "0b6312b803959d08a029da4f0feb7bf4f99a1cbb9788ec404157e82b766c0d45"
+    },
+    {
+      "id": "05",
+      "file": "screenshots/w0031-saltline-surf/06-journal-desktop.jpg",
+      "label": "Journal Index (pages/journal.html)",
+      "bytes": 219713,
+      "sha256": "3c63be5379915818a05c26623333f1b234d05a7c0c6cec17bc747749e13a05dc"
+    },
+    {
+      "id": "06",
+      "file": "screenshots/w0031-saltline-surf/07-article-desktop.jpg",
+      "label": "Journal Article (pages/journal/reading-a-blank.html)",
+      "bytes": 257309,
+      "sha256": "06d7af317305b7249a34b3f4418adceccf1f0eccf947b70118d2d610be97b3ad"
+    },
+    {
+      "id": "07",
+      "file": "screenshots/w0031-saltline-surf/08-home-hero-mobile.jpg",
+      "label": "Home Hero (Mobile 390x844)",
+      "bytes": 59220,
+      "sha256": "f54725bf07469b9eca102ea3dcb79c410ada5124416706d90d2b3b9bd7824bb8"
+    },
+    {
+      "id": "08",
+      "file": "screenshots/w0031-saltline-surf/09-home-full-mobile.jpg",
+      "label": "Home Full Page (Mobile)",
+      "bytes": 359310,
+      "sha256": "5980f34ac88c923a1d60e872ffc93ed26be1ddc6c90c5c862e773c2cea9ba6f4"
     }
   ],
-  "totals": {
-    "sealed_packages": 1,
-    "packages_at_100": 1,
-    "evidence_passed": 17,
-    "tests_passed": 10,
-    "tests_total": 10,
-    "accessibility_violations": 0
-  },
-  "seal": "3ec0fe85e41f373fa966cde55740a96f4fde1be2d1a8d001203686a381da09cd"
+  "browserErrors": []
 }

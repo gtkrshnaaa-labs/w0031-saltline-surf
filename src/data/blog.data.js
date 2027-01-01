@@ -15,7 +15,7 @@
       "A blank with a straight grain and an even deck cuts cleaner and leaves fewer surprises when the light hits the rail."
     ],
     "related": "harbour-log-92",
-    "image": "assets/images/items/harbour-log-92.png"
+    "image": "assets/images/items/harbour-log-92.jpg"
   },
   {
     "slug": "why-a-single-fin-still-works",
@@ -30,7 +30,7 @@
       "It rewards a quiet stance and a well-timed step. Once you feel that trim, other setups feel busy."
     ],
     "related": "harbour-log-92",
-    "image": "assets/images/items/harbour-log-92.png"
+    "image": "assets/images/items/harbour-log-92.jpg"
   },
   {
     "slug": "fixing-a-ding-before-it-spreads",
@@ -45,7 +45,7 @@
       "A bit of sanding and a quick wipe of wax and the board is watertight again. Bring it by if you are unsure."
     ],
     "related": "twin-keel-fish-58",
-    "image": "assets/images/items/twin-keel-fish-58.png"
+    "image": "assets/images/items/twin-keel-fish-58.jpg"
   },
   {
     "slug": "the-quiver-of-three",
@@ -60,7 +60,7 @@
       "Start with the board that makes you paddle out most often, then add the others as the seasons ask."
     ],
     "related": "saltline-mid-72",
-    "image": "assets/images/items/saltline-mid-72.png"
+    "image": "assets/images/items/saltline-mid-72.jpg"
   }
 ];
 })(window.SaltlineSurfApp = window.SaltlineSurfApp || {});

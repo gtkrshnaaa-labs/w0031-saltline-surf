@@ -19,8 +19,8 @@
       "Single fin",
       "Small clean waves"
     ],
-    "tint": "#e8d5b0",
-    "image": "assets/images/items/harbour-log-92.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/harbour-log-92.jpg",
     "facts": [
       [
         "Length",
@@ -77,8 +77,8 @@
       "5-fin box",
       "Waist to head high"
     ],
-    "tint": "#d9e4dc",
-    "image": "assets/images/items/saltline-mid-72.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/saltline-mid-72.jpg",
     "facts": [
       [
         "Length",
@@ -135,8 +135,8 @@
       "Twin keel",
       "Knee to chest high"
     ],
-    "tint": "#d8dfd5",
-    "image": "assets/images/items/twin-keel-fish-58.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/twin-keel-fish-58.jpg",
     "facts": [
       [
         "Length",
@@ -193,8 +193,8 @@
       "Thruster",
       "Chest to overhead"
     ],
-    "tint": "#d7e0e2",
-    "image": "assets/images/items/pocket-thruster-510.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/pocket-thruster-510.jpg",
     "facts": [
       [
         "Length",
@@ -251,8 +251,8 @@
       "Single fin",
       "Small longboard waves"
     ],
-    "tint": "#ecd9b4",
-    "image": "assets/images/items/noserider-96.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/noserider-96.jpg",
     "facts": [
       [
         "Length",
@@ -309,8 +309,8 @@
       "Single fin",
       "Waist to shoulder high"
     ],
-    "tint": "#e2dcc8",
-    "image": "assets/images/items/egg-round-66.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/egg-round-66.jpg",
     "facts": [
       [
         "Length",
@@ -367,8 +367,8 @@
       "Thruster",
       "Head high and up"
     ],
-    "tint": "#d6dfe3",
-    "image": "assets/images/items/step-up-gun-70.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/step-up-gun-70.jpg",
     "facts": [
       [
         "Length",
@@ -425,8 +425,8 @@
       "Three soft fins",
       "First waves and small surf"
     ],
-    "tint": "#e5e1ca",
-    "image": "assets/images/items/foam-school-80.png",
+    "tint": "#f4f4f5",
+    "image": "assets/images/items/foam-school-80.jpg",
     "facts": [
       [
         "Length",
